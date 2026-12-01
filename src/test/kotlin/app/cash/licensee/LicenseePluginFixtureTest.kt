@@ -83,6 +83,7 @@ class LicenseePluginFixtureTest(
       "plugin-android-application-product-flavors",
       "plugin-android-dynamic-feature",
       "plugin-android-dynamic-feature-product-flavors",
+      "plugin-android-kotlin-multiplatform-library",
       "plugin-android-library",
       "plugin-android-library-product-flavors",
       "plugin-android-report-dir",

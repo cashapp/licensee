@@ -80,6 +80,9 @@ class LicenseePlugin : Plugin<Project> {
     project.pluginManager.withPlugin("com.android.dynamic-feature") {
       configureAndroidPlugin(project, extension)
     }
+    project.pluginManager.withPlugin("com.android.kotlin.multiplatform.library") {
+      configureAndroidPlugin(project, extension)
+    }
 
     project.afterEvaluate {
       require(BASE_TASK_NAME in project.tasks.names) {
